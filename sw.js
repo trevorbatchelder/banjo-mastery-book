@@ -2,7 +2,7 @@
 // The cache name is versioned per publish: raise it and the new worker takes over at once and drops the older one.
 // Every app on this site shares one origin, so this worker only ever deletes the banjo's own caches: its older builds, and
 // what the first banjo app left when it lived here (its caches were named banjo-mastery-book-*).
-const C = 'banjo-root-20261227110000';
+const C = 'banjo-root-20261227130448';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(FILES))); });
