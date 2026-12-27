@@ -1,18 +1,18 @@
 {
- "name": "The Guide to Banjo Mastery",
- "short_name": "Banjo Mastery",
+ "name": "Banjo",
+ "short_name": "Banjo",
  "id": ".",
  "start_url": ".",
  "lang": "en",
- "description": "An interactive five-string banjo method \u2014 open G, the 5th string, chords and the three moveable forms, Scruggs rolls and clawhammer, scales, the capo and tunes you can hear and practise.",
+ "description": "The five-string banjo: rolls and clawhammer with every finger shown, chords and movable shapes, scales, first tunes, and a Create page that writes what you play as five-line tab.",
  "display": "standalone",
  "orientation": "any",
  "categories": [
   "education",
   "music"
  ],
- "background_color": "#f6efe0",
- "theme_color": "#f6efe0",
+ "background_color": "#1c2329",
+ "theme_color": "#1c2329",
  "icons": [
   {
    "src": "icon-192.png",
@@ -27,20 +27,20 @@
  ],
  "shortcuts": [
   {
-   "name": "Learn",
-   "url": "./#learn"
-  },
-  {
    "name": "Right Hand",
    "url": "./#righthand"
+  },
+  {
+   "name": "Chords",
+   "url": "./#chords"
   },
   {
    "name": "Scales",
    "url": "./#scales"
   },
   {
-   "name": "Song Sketchpad",
-   "url": "./#sketch"
+   "name": "Create",
+   "url": "./#create"
   }
  ]
 }
